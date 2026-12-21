@@ -1,6 +1,7 @@
 # Lesson Pack
 
-Lesson Pack is a macOS app for English teachers: from a recording of a lesson it makes
+Lesson Pack is a macOS app for English teachers: from a recording of a lesson, or a
+document with its text (TXT, MD, DOC, DOCX, PDF), it makes
 vocabulary, listening tasks, an article with tasks, a translation task, answer keys,
 Word documents and printable pages.
 
@@ -23,13 +24,15 @@ warnings.
 ## Updates
 
 Lesson Pack checks this page for a new version at launch and once a day; this can be turned
-off in Settings ▸ Updates. To update, download the new `LessonPack.dmg` and replace the app
-in Applications. Lessons and settings are kept.
+off in Settings ▸ Updates. Since 1.0.2 it installs the update itself: press **Install Update**,
+and Lesson Pack downloads it, checks the developer's signature and opens again. From 1.0.0,
+download the new `LessonPack.dmg` and replace the app in Applications. Lessons and settings
+are kept.
 
 ## Privacy
 
 Speech is transcribed on the Mac. The app connects only to the language model server you set,
-to GitHub for the update check and to Hugging Face to download the speech model once
+to GitHub for updates and to Hugging Face to download the speech model once
 (about 490 MB, at the first launch). Nothing about you or your lessons is sent anywhere else.
 
 This repository holds releases only; the source code is private.
