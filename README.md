@@ -17,8 +17,8 @@ Word documents and printable pages.
 3. In **Settings ▸ Language model** enter an OpenAI-compatible server (OpenAI, DeepSeek,
    OpenRouter, or a local LM Studio, Ollama, oMLX), the API key if needed and the model.
 
-If macOS says the app cannot be checked, open **System Settings ▸ Privacy & Security** and
-press **Open Anyway** next to Lesson Pack.
+Lesson Pack is signed with a Developer ID and notarized by Apple, so macOS opens it without
+warnings.
 
 ## Updates
 
